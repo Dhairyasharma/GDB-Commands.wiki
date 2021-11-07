@@ -50,8 +50,22 @@
 
 `x/s <memory-address>` - **Examining value at memory address in ascii format.**
 
-
 `shell <command>` - **Execute OS commands.**
+
+`awatch <variable>` - **Pauses whenever the value is read/written in variable. Condition: variable is need to be in scope.**
+
+`rwatch <variable>` - **Pauses only when variable is read.**
+
+`catch syscall [name|number]` - **Pauses whenever the syscall is called.**
+
+`info breakpoints` - **Getting information of all breakpoints.**
+
+`jump [line|address]` - **Jumps at specified line or address.**
+
+
+
+
+
 
 
 
