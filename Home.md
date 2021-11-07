@@ -51,6 +51,9 @@
 `x/s <memory-address>` - **Examining value at memory address in ascii format.**
 
 
+`shell <command>` - **Execute OS commands.**
+
+
 
 
 
