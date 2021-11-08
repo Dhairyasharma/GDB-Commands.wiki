@@ -62,6 +62,12 @@
 
 `jump [line|address]` - **Jumps at specified line or address.**
 
+`catch [load|unload]` - **Breaks whenever a library is loaded or unloaded.**
+
+`info [local|variable]` - **Getting info about local variable in current stack and global variables**
+
+
+
 
 
 
