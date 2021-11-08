@@ -2,7 +2,7 @@
 
 `set disassembly-flavor intel` - **Setting the intel syntax.**
 
-`run` - **run the binary inside gdb.**
+`run or r` - **run the binary inside gdb.**
 
 `break * <memory-address>` -  **Setting a break point at given memory address.**
 
