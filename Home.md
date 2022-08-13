@@ -46,6 +46,8 @@
 
 `nexti` - **Moving Instruction Register by one step**
 
+`stepi` - **Step into function**
+
 `continue` - **Continue executing instruction until next breakpoint.**
 
 `x/s <memory-address>` - **Examining value at memory address in ascii format.**
